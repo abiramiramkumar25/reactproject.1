@@ -1,0 +1,112 @@
+
+/* Footer.css */
+
+.main-footer {
+  margin-top: 20px;
+  background-color: #1a1a1a;
+  color: #eee;
+  padding: 50px 20px 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-col h4 {
+  margin-bottom: 15px;
+  color: #00c853;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 8px;
+}
+
+.footer-col ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: #00e676;
+}
+
+.brand h2 {
+  color: #fff;
+}
+
+.brand p {
+  font-size: 14px;
+  color: #ccc;
+  margin-top: 10px;
+}
+
+.newsletter p {
+  font-size: 14px;
+  color: #ccc;
+  margin-bottom: 10px;
+}
+
+.newsletter form {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.newsletter input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+.newsletter button {
+  padding: 10px 9px;
+  background-color: #00c853;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.newsletter button:hover {
+  background-color: #00e676;
+}
+
+.social-icons {
+  display: flex;
+  gap: 12px;
+  font-size: 1.5rem;
+}
+
+.social-icons a {
+  color: #eee;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #00e676;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 0.9rem;
+  padding-top: 15px;
+  border-top: 1px solid #333;
+}
+
